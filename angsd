@@ -1,0 +1,5 @@
+angsd:
+
+minind: 50% of n
+setmindepth: minind x desired reads per ind (3-4, i've been using 3)
+setmaxdepth: mean depth x # of ind = total mean depth, then multiply this value by 2
