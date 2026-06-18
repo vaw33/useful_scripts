@@ -3,3 +3,5 @@ angsd:
 minind: 50% of n
 setmindepth: minind x desired reads per ind (3-4, i've been using 3)
 setmaxdepth: (mean depth x # of ind = total mean depth) x 2 
+setmindepthind: lowest depth you want to include. i have this set at 1 bc i have low cov samples
+setmaxdepthind: highest depth x 2.5
